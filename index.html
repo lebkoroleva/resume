@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лебедева Ирина Анатольевна | Репетитор по информатике</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Caveat:wght@400;700&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* BASE STYLES */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: #F8F7F5;
+            color: #1C1C1C;
+            font-size: 20px;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* BRANDING - Fixed Top Left (Replaced Social Icons) */
+        .fixed-branding {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        .branding-text {
+            display: inline-block;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 24px;
+            color: #0F1A2E;
+            text-decoration: none;
+            background: #fff;
+            padding: 10px 20px;
+            border: 2.5px solid #0F1A2E;
+            border-radius: 8px;
+            box-shadow: 3px 3px 0 rgba(15,26,46,0.15);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .branding-text:hover {
+            transform: translateY(-3px);
+            box-shadow: 4px 5px 0 rgba(15,26,46,0.3);
+            background: #0F1A2E;
+            color: #fff;
+        }
+
+        /* HERO STYLES */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #fff;
+            background-image: linear-gradient(#EDEAE4 1px, transparent 1px),
+            linear-gradient(90deg, #EDEAE4 1px, transparent 1px);
+            background-size: 22px 22px;
+        }
+        .hero-content {
+            max-width: 800px;
+        }
+        .avatar-container {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 3px solid #0F1A2E;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            box-shadow: 3px 4px 0 rgba(28,28,28,.1);
+        }
+        .badge {
+            display: inline-block;
+            background: #0F1A2E;
+            color: #fff;
+            padding: 8px 24px;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .main-title {
+            font-size: 48px;
+            font-weight: 900;
+            color: #0F1A2E;
+            margin: 0 0 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .subtitle {
+            font-family: 'Caveat', cursive;
+            font-size: 60px;
+            color: #3C2E54;
+            font-weight: 400;
+            margin: 0 0 14px;
+        }
+        .tagline {
+            font-size: 16px;
+            color: #5D6C83;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+        .expert-badge {
+            width: 140px;
+            height: 140px;
+            border: 3px solid #0F1A2E;
+            border-radius: 50%;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #0F1A2E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            padding: 12px;
+            transform: rotate(-7deg);
+            opacity: .7;
+        }
+
+        /* SECTION STYLES */
+        .section {
+            padding: 80px 20px;
+            position: relative;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 44px;
+            font-weight: 900;
+            color: #0F1A2E;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin: 0 0 8px;
+            text-align: center;
+        }
+        .section-divider {
+            width: 90px;
+            height: 4px;
+            background: #3C2E54;
+            margin: 0 auto 12px;
+            border-radius: 2px;
+        }
+        .section-subtitle {
+            font-family: 'Caveat', cursive;
+            font-size: 40px;
+            color: #3C2E54;
+            text-align: center;
+            margin: 0 0 40px;
+        }
+
+        /* DIVIDER */
+        .divider {
+            text-align: center;
+            padding: 30px 0;
+        }
+        .dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #0F1A2E;
+            border-radius: 50%;
+            margin: 0 8px;
+            opacity: 0.2;
+        }
+        .dot:nth-child(2) {
+            opacity: 0.4;
+        }
+
+        /* RESULTS SECTION */
+        .results-section {
+            background: #F8F7F5;
+        }
+        .chart-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            border: 2.5px solid #0F1A2E;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 4px 5px 0 rgba(15,26,46,.1);
+            position: relative;
+        }
+        .chart-header {
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .chart-label {
+            position: absolute;
+            font-family: 'Fira Code', monospace;
+            font-size: 14px;
+            font-weight: 700;
+            color: #8B4545;
+        }
+        .max-label {
+            left: 0;
+            top: 0;
+        }
+        .min-label {
+            left: 0;
+            top: 200px;
+        }
+        .chart-wrapper {
+            position: relative;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        .results-chart {
+            width: 100%;
+            min-width: 800px;
+            height: auto;
+        }
+        .chart-line {
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .upper-line {
+            stroke: #E89B5A;
+            stroke-width: 3;
+        }
+        .lower-line {
+            stroke: #0F1A2E;
+            stroke-width: 2;
+            stroke-dasharray: 5,3;
+        }
+        .data-point {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .data-point:hover {
+            r: 10;
+            filter: drop-shadow(0 0 5px rgba(0,0,0,0.3));
+        }
+        .data-point.highlight {
+            animation: pulse 2s infinite;
+        }
+        .score-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            fill: #0F1A2E;
+        }
+        .score-label.small {
+            font-size: 14px;
+        }
+        .score-label.highlight {
+            font-size: 20px;
+            fill: #E89B5A;
+        }
+        .year-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            fill: #5D6C83;
+        }
+        .year-label.highlight {
+            fill: #E89B5A;
+            font-weight: 900;
+        }
+        .rocket-icon {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 80px;
+            height: 80px;
+            animation: rocketFly 3s ease-in-out infinite;
+        }
+        .rocket-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+        .chart-stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid #EDEAE4;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 48px;
+            font-weight: 900;
+            color: #0F1A2E;
+            line-height: 1;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #5D6C83;
+            margin-top: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        @keyframes rocketFly {
+            0%, 100% { transform: translateY(0) rotate(-10deg); }
+            50% { transform: translateY(-10px) rotate(-5deg); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.8; }
+        }
+
+        /* TIMELINE STYLES */
+        .timeline {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: repeating-linear-gradient(to bottom, #0F1A2E 0, #0F1A2E 12px, transparent 12px, transparent 18px);
+            transform: translateX(-50%);
+        }
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+        }
+        .timeline-content {
+            padding: 24px 28px;
+            background: #fff;
+            border: 2px solid #B8B3AA;
+            box-shadow: 3px 3px 0 rgba(28,28,28,.06);
+            position: relative;
+        }
+        .timeline-content.left {
+            width: 46%;
+            border-radius: 8px 4px 9px 5px;
+        }
+        .timeline-content.right {
+            width: 46%;
+            margin-left: 54%;
+            border-radius: 4px 8px 5px 9px;
+        }
+        .timeline-dot {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background: #fff;
+            border: 3.5px solid #0F1A2E;
+            border-radius: 50%;
+            z-index: 2;
+            top: 28px;
+        }
+        .timeline-content.left .timeline-dot {
+            right: -32px;
+        }
+        .timeline-content.right .timeline-dot {
+            left: -32px;
+        }
+        .timeline-year {
+            display: inline-block;
+            background: #0F1A2E;
+            color: #fff;
+            padding: 3px 12px;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .timeline-title {
+            font-weight: 700;
+            font-size: 22px;
+            color: #0F1A2E;
+            margin-bottom: 4px;
+        }
+        .timeline-subtitle {
+            font-size: 18px;
+            color: #5D6C83;
+        }
+        .timeline-badge {
+            display: inline-block;
+            background: rgba(60,46,84,.06);
+            color: #3C2E54;
+            padding: 4px 12px;
+            font-size: 15px;
+            font-weight: 600;
+            margin-top: 8px;
+            border: 1.5px solid rgba(60,46,84,.15);
+            border-radius: 5px;
+        }
+
+        /* EXPERIENCE SECTION */
+        .experience-section {
+            background: #fff;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .stat-card {
+            padding: 36px 20px;
+            text-align: center;
+            background: #fff;
+            border: 2.5px solid #1C1C1C;
+            border-radius: 8px 4px 9px 5px;
+            box-shadow: 3px 3px 0 rgba(28,28,28,.08);
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        .stat-number {
+            font-size: 64px;
+            font-weight: 900;
+            color: #0F1A2E;
+            line-height: 1;
+            margin: 14px 0 6px;
+        }
+        .stat-text {
+            font-size: 18px;
+            color: #5D6C83;
+        }
+
+        /* ACHIEVEMENTS SECTION */
+        .achievements-section {
+            background: #F8F7F5;
+        }
+        .achievements-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .achievement-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px;
+            margin-bottom: 14px;
+            background: #fff;
+            border: 2px solid #B8B3AA;
+            border-radius: 7px 5px 8px 4px;
+            transition: all 0.3s ease;
+        }
+        .achievement-item:hover {
+            transform: translateX(5px);
+            box-shadow: 3px 3px 0 rgba(28,28,28,.08);
+        }
+        .achievement-text {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        /* PROFILE SECTION */
+        .profile-section {
+            background: #fff;
+        }
+        .venn-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .venn-card {
+            padding: 36px 24px;
+            text-align: center;
+            background: #fff;
+            border: 2.5px solid #0F1A2E;
+            border-radius: 8px 4px 9px 5px;
+            box-shadow: 3px 3px 0 rgba(28,28,28,.08);
+            transition: all 0.3s ease;
+        }
+        .venn-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 5px 6px 0 rgba(15,26,46,0.15);
+        }
+        .venn-title {
+            font-size: 26px;
+            font-weight: 900;
+            color: #0F1A2E;
+            text-transform: uppercase;
+            margin: 14px 0 8px;
+        }
+        .venn-text {
+            font-family: 'Caveat', cursive;
+            font-size: 30px;
+            color: #5D6C83;
+        }
+
+        /* ARSENAL SECTION */
+        .arsenal-section {
+            background: #F8F7F5;
+        }
+        .code-editor {
+            max-width: 740px;
+            margin: 0 auto 30px;
+            background: #0F1117;
+            border: 2.5px solid #1C1C1C;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 4px 5px 0 rgba(28,28,28,.15);
+        }
+        .editor-header {
+            background: #1A1D27;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 2px solid #2A2D37;
+        }
+        .editor-buttons {
+            display: flex;
+            gap: 8px;
+        }
+        .editor-btn {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 2px solid;
+        }
+        .editor-btn.red {
+            border-color: #ff5f57;
+        }
+        .editor-btn.yellow {
+            border-color: #ffbd2e;
+        }
+        .editor-btn.green {
+            border-color: #28ca42;
+        }
+        .editor-title {
+            color: #5A5D6A;
+            font-size: 16px;
+            font-family: 'Fira Code', monospace;
+            margin-left: 12px;
+        }
+        .editor-content {
+            padding: 24px;
+            font-family: 'Fira Code', monospace;
+            font-size: 18px;
+            line-height: 2.4;
+            color: #ccc;
+        }
+        .code-line {
+            display: flex;
+        }
+        .line-num {
+            color: #3A3D47;
+            display: inline-block;
+            width: 30px;
+            text-align: right;
+            margin-right: 18px;
+        }
+        .comment {
+            color: #5C6A3F;
+        }
+        .keyword {
+            color: #9B7EC8;
+        }
+        .variable {
+            color: #7CAACC;
+        }
+        .boolean {
+            color: #4DB8A0;
+        }
+        .software-grid {
+            max-width: 740px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        .software-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: #fff;
+            border: 2px solid #B8B3AA;
+            border-radius: 7px 5px 8px 4px;
+            transition: all 0.3s ease;
+        }
+        .software-item:hover {
+            transform: translateX(5px);
+            box-shadow: 3px 3px 0 rgba(28,28,28,.08);
+        }
+        .software-name {
+            font-weight: 600;
+            font-size: 18px;
+            flex: 1;
+        }
+        .checkmark {
+            color: #4DB8A0;
+            font-weight: 700;
+            font-size: 24px;
+        }
+
+        /* STRATEGY SECTION */
+        .strategy-section {
+            background: #fff;
+        }
+        .strategy-quote {
+            max-width: 900px;
+            margin: 0 auto 36px;
+            font-family: 'Caveat', cursive;
+            font-size: 40px;
+            color: #0F1A2E;
+            text-align: center;
+            padding: 22px 28px;
+            border-left: 5px solid #3C2E54;
+            background: rgba(60,46,84,.04);
+        }
+        .strategy-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+        .strategy-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px;
+            background: #fff;
+            border: 2px solid #B8B3AA;
+            border-radius: 7px 5px 8px 4px;
+            transition: all 0.3s ease;
+        }
+        .strategy-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 4px 4px 0 rgba(28,28,28,.08);
+        }
+        .strategy-title {
+            font-weight: 700;
+            color: #0F1A2E;
+            font-size: 20px;
+            margin-bottom: 2px;
+        }
+        .strategy-desc {
+            font-size: 18px;
+            color: #5D6C83;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #0F1A2E;
+            color: #fff;
+            padding: 60px 20px 40px;
+        }
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .footer-social h3 {
+            font-size: 24px;
+            margin: 0 0 20px;
+            font-weight: 700;
+        }
+        .footer-links {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .footer-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: #fff;
+            color: #0F1A2E;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .footer-link svg {
+            width: 24px;
+            height: 24px;
+        }
+        .footer-link.vk-link:hover {
+            background: #4C75A3;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+        .footer-link.telegram-link:hover {
+            background: #0088cc;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+        .footer-info {
+            text-align: right;
+            opacity: 0.8;
+        }
+        .footer-info p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        /* PARALLAX EFFECT */
+        [data-parallax] {
+            will-change: transform;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1024px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .venn-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 768px) {
+            .fixed-branding {
+                top: 10px;
+                left: 10px;
+            }
+            .branding-text {
+                font-size: 18px;
+                padding: 8px 16px;
+            }
+            .hero {
+                margin-top: 0;
+            }
+            .main-title {
+                font-size: 32px;
+            }
+            .subtitle {
+                font-size: 40px;
+            }
+            .section-title {
+                font-size: 32px;
+            }
+            .section-subtitle {
+                font-size: 30px;
+            }
+            .chart-container {
+                padding: 20px;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-item {
+                flex-direction: column;
+            }
+            .timeline-content {
+                width: 100% !important;
+                margin-left: 50px !important;
+            }
+            .timeline-dot {
+                left: -38px !important;
+                right: auto !important;
+            }
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .software-grid {
+                grid-template-columns: 1fr;
+            }
+            .strategy-grid {
+                grid-template-columns: 1fr;
+            }
+            .stat-number {
+                font-size: 48px;
+            }
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-info {
+                text-align: center;
+            }
+            .footer-links {
+                justify-content: center;
+            }
+        }
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 26px;
+            }
+            .subtitle {
+                font-size: 32px;
+            }
+            .expert-badge {
+                width: 120px;
+                height: 120px;
+                font-size: 11px;
+            }
+            .chart-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .stat-value {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- BRANDING (Fixed Top Left) -->
+<div class="fixed-branding" data-parallax="0.05">
+    <a href="#hero" class="branding-text">Инфоаналитика</a>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="hero" data-parallax="0.2">
+    <div class="hero-content">
+        <div class="avatar-container">
+            <svg class="avatar-icon" width="90" height="90" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="14" r="8" stroke="#0F1A2E" stroke-width="2.5"/>
+                <path d="M8 42c0-9 7-16 16-16s16 7 16 16" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+        </div>
+        <div class="badge">R. · Репетитор</div>
+        <h1 class="main-title">Лебедева Ирина Анатольевна</h1>
+        <h2 class="subtitle">Репетитор по информатике и IT-профориентации</h2>
+        <p class="tagline">Качество · Уровень · Профессионализм</p>
+        <div class="expert-badge">
+            <svg width="26" height="26" viewBox="0 0 48 48" fill="none">
+                <path d="M24 4c-4 8-4 16-2 24h4c2-8 2-16-2-24z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="24" cy="18" r="3" stroke="#0F1A2E" stroke-width="2"/>
+            </svg>
+            Эксперт по профориентации в IT
+        </div>
+    </div>
+</div>
+
+<!-- STUDENT RESULTS SECTION -->
+<div class="section results-section" data-parallax="0.1">
+    <div class="container">
+        <h2 class="section-title">Результаты учеников на ЕГЭ</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Динамика успеваемости по годам</p>
+        <div class="chart-container">
+            <div class="chart-header">
+                <div class="chart-label max-label">MAX = 100</div>
+                <div class="chart-label min-label">MIN = 40</div>
+            </div>
+            <div class="chart-wrapper">
+                <svg class="results-chart" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+                    <line x1="50" y1="50" x2="750" y2="50" stroke="#E0D5C7" stroke-width="1" stroke-dasharray="5,5"/>
+                    <line x1="50" y1="250" x2="750" y2="250" stroke="#E0D5C7" stroke-width="1" stroke-dasharray="5,5"/>
+                    <line x1="50" y1="50" x2="750" y2="50" stroke="#D4A5A5" stroke-width="2"/>
+                    <line x1="50" y1="250" x2="750" y2="250" stroke="#D4A5A5" stroke-width="2"/>
+                    <polyline class="chart-line upper-line" points="50,350 150,164 250,106 350,200 450,95 550,155 650,155 750,220 850,70" fill="none" stroke="#E89B5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polyline class="chart-line lower-line" points="50,350 150,304 250,294 350,294 450,304 550,285 650,290 750,300 850,305" fill="none" stroke="#0F1A2E" stroke-width="2" stroke-dasharray="5,3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle class="data-point" cx="150" cy="164" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="150" y="150" text-anchor="middle" class="score-label">86</text>
+                    <circle class="data-point" cx="150" cy="304" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="150" y="330" text-anchor="middle" class="score-label small">46</text>
+                    <circle class="data-point" cx="250" cy="106" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="250" y="92" text-anchor="middle" class="score-label">94</text>
+                    <circle class="data-point" cx="250" cy="294" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="250" y="280" text-anchor="middle" class="score-label small">56</text>
+                    <circle class="data-point" cx="350" cy="200" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="350" y="186" text-anchor="middle" class="score-label">80</text>
+                    <circle class="data-point" cx="350" cy="294" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="350" y="280" text-anchor="middle" class="score-label small">56</text>
+                    <circle class="data-point" cx="450" cy="95" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="450" y="81" text-anchor="middle" class="score-label">95</text>
+                    <circle class="data-point" cx="450" cy="304" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="450" y="330" text-anchor="middle" class="score-label small">46</text>
+                    <circle class="data-point" cx="550" cy="155" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="550" y="141" text-anchor="middle" class="score-label">85</text>
+                    <circle class="data-point" cx="550" cy="285" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="550" y="271" text-anchor="middle" class="score-label small">65</text>
+                    <circle class="data-point" cx="650" cy="155" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="650" y="141" text-anchor="middle" class="score-label">85</text>
+                    <circle class="data-point" cx="650" cy="290" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="650" y="276" text-anchor="middle" class="score-label small">60</text>
+                    <circle class="data-point" cx="750" cy="220" r="6" fill="#E89B5A" stroke="#0F1A2E" stroke-width="2"/>
+                    <text x="750" y="206" text-anchor="middle" class="score-label">78</text>
+                    <circle class="data-point" cx="750" cy="300" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="750" y="326" text-anchor="middle" class="score-label small">50</text>
+                    <circle class="data-point highlight" cx="850" cy="70" r="8" fill="#E89B5A" stroke="#0F1A2E" stroke-width="3"/>
+                    <text x="850" y="56" text-anchor="middle" class="score-label highlight">98</text>
+                    <circle class="data-point" cx="850" cy="305" r="6" fill="#0F1A2E" stroke="#fff" stroke-width="2"/>
+                    <text x="850" y="331" text-anchor="middle" class="score-label small">45</text>
+                    <text x="150" y="380" text-anchor="middle" class="year-label">2018</text>
+                    <text x="250" y="380" text-anchor="middle" class="year-label">2019</text>
+                    <text x="350" y="380" text-anchor="middle" class="year-label">2020</text>
+                    <text x="450" y="380" text-anchor="middle" class="year-label">2021</text>
+                    <text x="550" y="380" text-anchor="middle" class="year-label">2022</text>
+                    <text x="650" y="380" text-anchor="middle" class="year-label">2023</text>
+                    <text x="750" y="380" text-anchor="middle" class="year-label">2024</text>
+                    <text x="850" y="380" text-anchor="middle" class="year-label highlight">2025</text>
+                </svg>
+                <div class="rocket-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <path d="M32 4C20 16 16 32 16 44c0 8 6 16 16 16s16-8 16-16c0-12-4-28-16-40z" stroke="#0F1A2E" stroke-width="2.5" fill="#fff"/>
+                        <circle cx="32" cy="28" r="6" stroke="#0F1A2E" stroke-width="2" fill="#E89B5A"/>
+                        <path d="M16 44l-8 12M48 44l8 12" stroke="#E89B5A" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M24 56l-4 8M40 56l4 8" stroke="#E89B5A" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="chart-stats">
+                <div class="stat-item">
+                    <div class="stat-value">98</div>
+                    <div class="stat-label">Максимум 2025</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">86</div>
+                    <div class="stat-label">Средний балл</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">+52</div>
+                    <div class="stat-label">Рост с 2018</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EDUCATION SECTION -->
+<div class="section education-section" data-parallax="0.05">
+    <div class="container">
+        <h2 class="section-title">Образование</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Почти 40 лет непрерывного обучения</p>
+        <div class="timeline"></div>
+    </div>
+</div>
+
+<div class="divider">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<!-- EXPERIENCE SECTION -->
+<div class="section experience-section" data-parallax="0.08">
+    <div class="container">
+        <h2 class="section-title">Опыт и экспертиза</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Профессиональный путь</p>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <svg width="52" height="52" viewBox="0 0 48 48" fill="none">
+                    <path d="M6 8h14c2 0 4 2 4 4v28c0-2-2-4-4-4H6V8z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M42 8H28c-2 0-4 2-4 4v28c0-2 2-4 4-4h14V8z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="stat-number">30</div>
+                <div class="stat-text">лет в педагогике</div>
+            </div>
+            <div class="stat-card">
+                <svg width="52" height="52" viewBox="0 0 48 48" fill="none">
+                    <rect x="4" y="6" width="40" height="28" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <line x1="16" y1="38" x2="32" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="24" y1="34" x2="24" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <polyline points="15,16 10,20 15,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <polyline points="33,16 38,20 33,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <div class="stat-number">27</div>
+                <div class="stat-text">лет информатики</div>
+            </div>
+            <div class="stat-card">
+                <svg width="52" height="52" viewBox="0 0 48 48" fill="none">
+                    <path d="M6 20l8-8h6l4 4-8 8" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M42 20l-8-8h-6l-4 4 8 8" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16 24l4 4 6-2 6 2 4-4" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="stat-number">17</div>
+                <div class="stat-text">лет частной практики</div>
+            </div>
+            <div class="stat-card">
+                <svg width="52" height="52" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="18" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <ellipse cx="24" cy="24" rx="8" ry="18" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="6" y1="24" x2="42" y2="24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div class="stat-number">10</div>
+                <div class="stat-text">лет дист. обучения</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="divider">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<!-- ACHIEVEMENTS SECTION -->
+<div class="section achievements-section" data-parallax="0.06">
+    <div class="container">
+        <h2 class="section-title">Достижения</h2>
+        <div class="section-divider"></div>
+        <div class="achievements-list">
+            <div class="achievement-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <path d="M16 6h16v14c0 5-4 8-8 8s-8-3-8-8V6z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <line x1="24" y1="28" x2="24" y2="34" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="16" y1="38" x2="32" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="achievement-text">Учитель года 2002</div>
+            </div>
+            <div class="achievement-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <path d="M16 6h16v14c0 5-4 8-8 8s-8-3-8-8V6z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <line x1="24" y1="28" x2="24" y2="34" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="16" y1="38" x2="32" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="achievement-text">Победитель ПНП «Образование» 2006 — Лучшие учителя России</div>
+            </div>
+            <div class="achievement-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <path d="M10 4h20l8 8v32H10V4z" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M30 4v8h8" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round"/>
+                    <line x1="16" y1="20" x2="32" y2="20" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="16" y1="26" x2="32" y2="26" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div class="achievement-text">15 научных статей и авторских программ</div>
+            </div>
+            <div class="achievement-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="30" r="12" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <circle cx="24" cy="30" r="7" stroke="#0F1A2E" stroke-width="1.5"/>
+                    <path d="M18 6l6 14" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M30 6l-6 14" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="achievement-text">Ученики — призёры Всероссийских конкурсов</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="divider">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<!-- PROFILE SECTION (VENN) -->
+<div class="section profile-section" data-parallax="0.07">
+    <div class="container">
+        <h2 class="section-title">Профиль</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Более 25 лет опыта на стыке дисциплин</p>
+        <div class="venn-grid">
+            <div class="venn-card">
+                <svg width="56" height="56" viewBox="0 0 48 48" fill="none">
+                    <rect x="4" y="6" width="40" height="28" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <line x1="16" y1="38" x2="32" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <line x1="24" y1="34" x2="24" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                    <polyline points="15,16 10,20 15,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <polyline points="33,16 38,20 33,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <h3 class="venn-title">Технарь</h3>
+                <p class="venn-text">Инженер-системотехник, 6 языков программирования</p>
+            </div>
+            <div class="venn-card">
+                <svg width="56" height="56" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="18" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <circle cx="24" cy="24" r="11" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="4" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="1.5" fill="#0F1A2E"/>
+                </svg>
+                <h3 class="venn-title">Управленец</h3>
+                <p class="venn-text">MBA, экс-завуч, стратегический подход</p>
+            </div>
+            <div class="venn-card">
+                <svg width="56" height="56" viewBox="0 0 48 48" fill="none">
+                    <path d="M24 42S6 30 6 18c0-6 5-12 12-12 4 0 6 2 6 2s2-2 6-2c7 0 12 6 12 12C42 30 24 42 24 42z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h3 class="venn-title">Гуманитарий</h3>
+                <p class="venn-text">Педагог, психолог, художественное образование</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="divider">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<!-- ARSENAL SECTION -->
+<div class="section arsenal-section" data-parallax="0.04">
+    <div class="container">
+        <h2 class="section-title">Арсенал «Технаря»</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">&gt;6 языков и профессиональное ПО</p>
+        <div class="code-editor">
+            <div class="editor-header">
+                <div class="editor-buttons">
+                    <span class="editor-btn red"></span>
+                    <span class="editor-btn yellow"></span>
+                    <span class="editor-btn green"></span>
+                </div>
+                <span class="editor-title">arsenal.js</span>
+            </div>
+            <div class="editor-content">
+                <div class="code-line"><span class="line-num">1</span><span class="comment">// Языки программирования</span></div>
+                <div class="code-line"><span class="line-num">2</span><span class="keyword">var</span> <span class="variable">Pascal</span> = <span class="boolean">true</span>;</div>
+                <div class="code-line"><span class="line-num">3</span><span class="keyword">var</span> <span class="variable">Python</span> = <span class="boolean">true</span>;</div>
+                <div class="code-line"><span class="line-num">4</span><span class="keyword">var</span> <span class="variable">CPlusPlus</span> = <span class="boolean">true</span>;</div>
+                <div class="code-line"><span class="line-num">5</span><span class="keyword">var</span> <span class="variable">VBA</span> = <span class="boolean">true</span>;</div>
+                <div class="code-line"><span class="line-num">6</span><span class="keyword">var</span> <span class="variable">Assembler</span> = <span class="boolean">true</span>;</div>
+                <div class="code-line"><span class="line-num">7</span><span class="keyword">var</span> <span class="variable">Algol</span> = <span class="boolean">true</span>;</div>
+            </div>
+        </div>
+        <div class="software-grid">
+            <div class="software-item">
+                <svg width="30" height="30" viewBox="0 0 48 48" fill="none">
+                    <rect x="6" y="6" width="36" height="36" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <line x1="6" y1="16" x2="42" y2="16" stroke="#0F1A2E" stroke-width="2"/>
+                    <line x1="18" y1="6" x2="18" y2="42" stroke="#0F1A2E" stroke-width="2"/>
+                </svg>
+                <span class="software-name">MS Office</span>
+                <span class="checkmark">✓</span>
+            </div>
+            <div class="software-item">
+                <svg width="30" height="30" viewBox="0 0 48 48" fill="none">
+                    <rect x="6" y="8" width="36" height="32" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <circle cx="16" cy="20" r="4" stroke="#0F1A2E" stroke-width="2"/>
+                </svg>
+                <span class="software-name">Photoshop, Corel, Gimp</span>
+                <span class="checkmark">✓</span>
+            </div>
+            <div class="software-item">
+                <svg width="30" height="30" viewBox="0 0 48 48" fill="none">
+                    <rect x="4" y="10" width="40" height="28" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <polygon points="20,18 20,30 32,24" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <span class="software-name">Movavi, Sony Vegas</span>
+                <span class="checkmark">✓</span>
+            </div>
+            <div class="software-item">
+                <svg width="30" height="30" viewBox="0 0 48 48" fill="none">
+                    <rect x="4" y="10" width="40" height="28" rx="3" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <polyline points="4,10 24,28 44,10" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <span class="software-name">Base Photoshop, Gimp</span>
+                <span class="checkmark">✓</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="divider">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<!-- STRATEGY SECTION -->
+<div class="section strategy-section" data-parallax="0.03">
+    <div class="container">
+        <h2 class="section-title">Стратегия «Управленца»</h2>
+        <div class="section-divider"></div>
+        <div class="strategy-quote">
+            «Подготовка — это не зубрёжка. Это управление проектом.»
+        </div>
+        <div class="strategy-grid">
+            <div class="strategy-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="18" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <circle cx="24" cy="24" r="11" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="4" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="1.5" fill="#0F1A2E"/>
+                </svg>
+                <div>
+                    <div class="strategy-title">MBA подход</div>
+                    <div class="strategy-desc">Методы Project Management в учебном плане</div>
+                </div>
+            </div>
+            <div class="strategy-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="18" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <circle cx="24" cy="24" r="11" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="4" stroke="#0F1A2E" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="1.5" fill="#0F1A2E"/>
+                </svg>
+                <div>
+                    <div class="strategy-title">Фокус на результат</div>
+                    <div class="strategy-desc">Стратегическое планирование поступления</div>
+                </div>
+            </div>
+            <div class="strategy-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="8" stroke="#0F1A2E" stroke-width="2.5"/>
+                    <path d="M24 4v6M24 38v6M4 24h6M38 24h6" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div>
+                    <div class="strategy-title">Реальные навыки</div>
+                    <div class="strategy-desc">Компетенции для IT-бизнеса</div>
+                </div>
+            </div>
+            <div class="strategy-item">
+                <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+                    <path d="M14 18c-4-3-4-9 0-12s8-2 10 1" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M34 18c4-3 4-9 0-12s-8-2-10 1" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M24 24c-3-2-8-3-10 0s-3 8 0 11 6 4 10 5" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M24 24c3-2 8-3 10 0s3 8 0 11-6 4-10 5" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div>
+                    <div class="strategy-title">Инновации</div>
+                    <div class="strategy-desc">Использование нейросетей в обучении</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER WITH SOCIAL LINKS -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-social">
+                <h3>Свяжитесь со мной</h3>
+                <div class="footer-links">
+                    <a href="https://vk.com/lebedevainfoanalitika" target="_blank" class="footer-link vk-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.785 16.135s.285-.032.431-.192c.134-.146.13-.419.13-.419s-.02-1.282.576-1.474c.588-.189 1.346 1.25 2.15 1.802.608.418 1.07.327 1.07.327l2.153-.03s1.126-.07.59-.958c-.044-.072-.314-.645-1.618-1.825-1.363-1.234-1.181-1.034.461-3.173.999-1.298 1.4-2.084 1.274-2.424-.12-.324-.857-.239-.857-.239l-2.448.015s-.182-.025-.316.056c-.132.08-.217.265-.217.265s-.389 1.035-.907 1.915c-1.093 1.857-1.531 1.958-1.712 1.843-.418-.27-.314-1.082-.314-1.658 0-1.793.272-2.536-.53-2.725-.267-.063-.464-.105-1.15-.112-.88-.009-1.622.003-2.044.208-.282.137-.5.44-.37.456.165.022.54.1.735.364.252.34.244 1.106.244 1.106s.146 2.153-.34 2.422c-.333.184-.791-.192-1.775-1.878-.504-.86-.885-1.81-.885-1.81s-.073-.18-.204-.276c-.158-.118-.378-.156-.378-.156l-2.32.015s-.348.01-.475.161c-.114.135-.009.416-.009.416s1.82 4.248 3.884 6.403c1.89 1.978 4.045 1.85 4.045 1.85h.975z"/>
+                        </svg>
+                        <span>напиши ВКонтакте</span>
+                    </a>
+                    <a href="https://t.me/lebedevainfoanalitika" target="_blank" class="footer-link telegram-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <span>напиши Telegram</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <p>© 2025 Лебедева Ирина Анатольевна</p>
+                <p>Репетитор по информатике и IT-профориентации</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Timeline Data
+    const timelineData = [
+        {
+            year: "1988",
+            title: "МГУПИ — Инженер-системотехник",
+            subtitle: "Аналитик. Воспитатель.",
+            badge: "Диплом с отличием",
+            side: "left",
+            icon: "laptop"
+        },
+        {
+            year: "Муз. школа",
+            title: "Музыкальная школа",
+            badge: "С отличием",
+            side: "right",
+            icon: "music"
+        },
+        {
+            year: "Худ. школа",
+            title: "Художественная школа",
+            subtitle: "Творческое образование",
+            side: "left",
+            icon: "palette"
+        },
+        {
+            year: "Школа",
+            title: "Общеобразовательная школа",
+            badge: "Серебряная медаль",
+            side: "right",
+            icon: "school"
+        },
+        {
+            year: "2013–2014",
+            title: "City Business School — MBA",
+            subtitle: "«Управление проектами»",
+            side: "left",
+            icon: "briefcase"
+        },
+        {
+            year: "Цифровая Экономика",
+            title: "Квалификация «Педагог-репетитор»",
+            side: "right",
+            icon: "user"
+        },
+        {
+            year: "2014",
+            title: "Магистр менеджмента",
+            subtitle: "«Управление проектами»",
+            side: "left",
+            icon: "document"
+        },
+        {
+            year: "2025",
+            title: "Повышение квалификации",
+            subtitle: "«Нейроосновы для лидера»",
+            badge: "Актуально",
+            side: "right",
+            icon: "brain"
+        }
+    ];
+
+    // Icons SVG
+    const icons = {
+        laptop: `<rect x="4" y="6" width="40" height="28" rx="3" stroke="#0F1A2E" stroke-width="2.5"></rect><line x1="16" y1="38" x2="32" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"></line><line x1="24" y1="34" x2="24" y2="38" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"></line><polyline points="15,16 10,20 15,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></polyline><polyline points="33,16 38,20 33,24" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></polyline>`,
+        music: `<ellipse cx="16" cy="36" rx="6" ry="5" stroke="#0F1A2E" stroke-width="2.5"></ellipse><line x1="22" y1="36" x2="22" y2="10" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"></line><path d="M22 10c6 0 12 3 12 8" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" fill="none"></path>`,
+        palette: `<path d="M24 4C12 4 4 14 4 24c0 6 4 8 8 6s6-6 10-6c6 0 4 10 10 10 8 0 14-8 14-16C46 10 36 4 24 4z" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="16" cy="18" r="2.5" fill="#0F1A2E"></circle><circle cx="24" cy="14" r="2.5" fill="#0F1A2E"></circle><circle cx="32" cy="18" r="2.5" fill="#0F1A2E"></circle>`,
+        school: `<rect x="8" y="18" width="32" height="24" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round" fill="none"></rect><polygon points="24,6 8,18 40,18" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round" fill="none"></polygon><rect x="20" y="30" width="8" height="12" stroke="#0F1A2E" stroke-width="2" fill="none"></rect>`,
+        briefcase: `<rect x="6" y="4" width="36" height="40" rx="3" stroke="#0F1A2E" stroke-width="2.5" fill="none"></rect><line x1="12" y1="14" x2="36" y2="14" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"></line><line x1="12" y1="22" x2="36" y2="22" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round"></line><path d="M30 32l4 6 8-10" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>`,
+        user: `<circle cx="24" cy="14" r="8" stroke="#0F1A2E" stroke-width="2.5"></circle><path d="M8 42c0-9 7-16 16-16s16 7 16 16" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round"></path><path d="M20 14l3 3 6-6" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>`,
+        document: `<path d="M10 4h20l8 8v32H10V4z" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round" fill="none"></path><path d="M30 4v8h8" stroke="#0F1A2E" stroke-width="2.5" stroke-linejoin="round" fill="none"></path><circle cx="24" cy="28" r="8" stroke="#0F1A2E" stroke-width="2"></circle><path d="M20 28l3 3 6-6" stroke="#0F1A2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>`,
+        brain: `<path d="M24 24c-3-2-8-3-10 0s-3 8 0 11 6 4 10 5" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M24 24c3-2 8-3 10 0s3 8 0 11-6 4-10 5" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14 18c-4-3-4-9 0-12s8-2 10 1" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M34 18c4-3 4-9 0-12s-8-2-10 1" stroke="#0F1A2E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>`
+    };
+
+    // Generate Timeline
+    function generateTimeline() {
+        const timeline = document.querySelector('.timeline');
+        if (!timeline) return;
+        timelineData.forEach((item) => {
+            const timelineItem = document.createElement('div');
+            timelineItem.className = 'timeline-item';
+            const isLeft = item.side === 'left';
+            const content = `
+                ${isLeft ? `<div style="width:54%;"></div>` : ''}
+                <div class="timeline-content ${item.side}">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">${item.year}</div>
+                    <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:4px;">
+                        <svg width="36" height="36" viewBox="0 0 48 48" fill="none" style="flex-shrink:0;margin-top:2px;">${icons[item.icon]}</svg>
+                        <div class="timeline-title">${item.title}</div>
+                    </div>
+                    ${item.subtitle ? `<div class="timeline-subtitle">${item.subtitle}</div>` : ''}
+                    ${item.badge ? `<div class="timeline-badge">${item.badge}</div>` : ''}
+                </div>
+                ${!isLeft ? `<div style="width:54%;"></div>` : ''}
+            `;
+            timelineItem.innerHTML = content;
+            timeline.appendChild(timelineItem);
+        });
+    }
+
+    // Parallax Effect
+    function initParallax() {
+        const parallaxElements = document.querySelectorAll('[data-parallax]');
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            parallaxElements.forEach(element => {
+                const speed = parseFloat(element.dataset.parallax) || 0.1;
+                const offset = scrolled * speed;
+                element.style.transform = `translateY(${offset}px)`;
+            });
+            // Branding subtle parallax
+            const branding = document.querySelector('.fixed-branding');
+            if (branding) {
+                branding.style.transform = `translateY(${scrolled * 0.05}px)`;
+            }
+        });
+    }
+
+    // Animate chart on scroll
+    function animateChart() {
+        const chart = document.querySelector('.results-chart');
+        if (!chart) return;
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const lines = entry.target.querySelectorAll('.chart-line');
+                    lines.forEach((line, index) => {
+                        const length = line.getTotalLength();
+                        line.style.strokeDasharray = length;
+                        line.style.strokeDashoffset = length;
+                        setTimeout(() => {
+                            line.style.transition = 'stroke-dashoffset 2s ease';
+                            line.style.strokeDashoffset = '0';
+                        }, index * 500);
+                    });
+                    const points = entry.target.querySelectorAll('.data-point');
+                    points.forEach((point, index) => {
+                        point.style.opacity = '0';
+                        point.style.transform = 'scale(0)';
+                        setTimeout(() => {
+                            point.style.transition = 'all 0.5s ease';
+                            point.style.opacity = '1';
+                            point.style.transform = 'scale(1)';
+                        }, index * 100);
+                    });
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        observer.observe(chart);
+    }
+
+    // Animate sections on scroll
+    function animateSections() {
+        const sections = document.querySelectorAll('.stat-card, .venn-card, .achievement-item, .strategy-item, .software-item');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '0';
+                    entry.target.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        entry.target.style.transition = 'all 0.6s ease';
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        sections.forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            observer.observe(section);
+        });
+    }
+
+    // Add hover effects to data points
+    function addDataPointEffects() {
+        document.querySelectorAll('.data-point').forEach(point => {
+            point.addEventListener('mouseenter', function() {
+                this.setAttribute('r', '10');
+            });
+            point.addEventListener('mouseleave', function() {
+                this.setAttribute('r', this.classList.contains('highlight') ? '8' : '6');
+            });
+        });
+    }
+
+    // Smooth scroll for links
+    function addSocialLinkEffects() {
+        document.querySelectorAll('.branding-text, .footer-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Allow external links to work normally
+                if (this.getAttribute('target') === '_blank') {
+                    return;
+                }
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    }
+
+    // Add typing effect to code editor (optional enhancement)
+    function animateCodeEditor() {
+        const codeLines = document.querySelectorAll('.code-line');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    codeLines.forEach((line, index) => {
+                        line.style.opacity = '0';
+                        line.style.transform = 'translateX(-10px)';
+                        setTimeout(() => {
+                            line.style.transition = 'all 0.3s ease';
+                            line.style.opacity = '1';
+                            line.style.transform = 'translateX(0)';
+                        }, index * 150);
+                    });
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+        const editor = document.querySelector('.code-editor');
+        if (editor) observer.observe(editor);
+    }
+
+    // Initialize everything
+    document.addEventListener('DOMContentLoaded', () => {
+        // Generate dynamic content
+        generateTimeline();
+        // Initialize animations
+        initParallax();
+        animateChart();
+        animateSections();
+        animateCodeEditor();
+        // Add interactive effects
+        addDataPointEffects();
+        addSocialLinkEffects();
+        // Add smooth scroll behavior for entire page
+        document.documentElement.style.scrollBehavior = 'smooth';
+        // Add loading animation for branding
+        const branding = document.querySelector('.branding-text');
+        if (branding) {
+            branding.style.opacity = '0';
+            branding.style.transform = 'translateX(-20px)';
+            setTimeout(() => {
+                branding.style.transition = 'all 0.5s ease';
+                branding.style.opacity = '1';
+                branding.style.transform = 'translateX(0)';
+            }, 300);
+        }
+    });
+
+    // Handle window resize for responsive parallax
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            // Recalculate parallax on resize if needed
+            window.dispatchEvent(new Event('scroll'));
+        }, 250);
+    });
+
+    // Add keyboard navigation support
+    document.addEventListener('keydown', (e) => {
+        // Allow arrow keys to scroll naturally
+        if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown'].includes(e.key)) {
+            return;
+        }
+    });
+
+    // Performance optimization: throttle scroll events
+    function throttle(func, limit) {
+        let inThrottle;
+        return function() {
+            const args = arguments;
+            const context = this;
+            if (!inThrottle) {
+                func.apply(context, args);
+                inThrottle = true;
+                setTimeout(() => inThrottle = false, limit);
+            }
+        };
+    }
+
+    // Apply throttling to scroll-based functions
+    window.addEventListener('scroll', throttle(() => {
+        // Any additional scroll handlers can be added here
+    }, 16)); // ~60fps
+</script>
+</body>
+</html>
